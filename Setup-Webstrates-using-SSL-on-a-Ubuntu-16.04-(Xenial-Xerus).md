@@ -15,7 +15,7 @@ $> sudo npm run build-babel
 Test the Webstrates server by running `npm start`. It should produce the following output.
 
 ```
-> webstrate@1.0.0 start /Users/raedle/Projects/Webstrates
+> webstrate@1.0.0 start /opt/Webstrates
 > node webstrates.js
 
 Basic auth enabled
