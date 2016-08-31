@@ -11,7 +11,7 @@
 - **Transient tag**  
   A `<transient>` tag lets users create DOM trees that are not being synced by Webstrates. That is to say, any changes made to the contents of a `<transient>` element (or the element itself) will not be persisted or shared among the other clients. Useful especially for storing data received through signaling.
  
-# 1.2.0
+# 1.2.0 (RELEASED)
 - **Signaling**  
   Subscribe to signals on DOM elements (`DOMElement.webstrates.on('signal', fn)`) and receive messages from other clients sending signals on the DOM element (`DOMElement.webstrate.signal(msg[, recipient])`). Useful especially for huge amounts of data that will be expensive to continuously publish through the DOM (e.g. sensor data).
 
