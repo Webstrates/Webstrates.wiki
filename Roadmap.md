@@ -1,4 +1,4 @@
-# 1.1.0 (RELEASED)
+# 1.1.0 ([RELEASED](/Webstrates/Webstrates/releases/tag/v1.1.0))
 - **Revert**  
  	Revert a document to a former version. Calling `/<id>?revert=<version>` will revert document `id` to `version` and redirect the user to  `/id`. This will apply operations on the current verison until the desired version is reached and will therefore not break, but only add additional operations.
  	
@@ -11,11 +11,11 @@
 - **Transient tag**  
   A `<transient>` tag lets users create DOM trees that are not being synced by Webstrates. That is to say, any changes made to the contents of a `<transient>` element (or the element itself) will not be persisted or shared among the other clients. Useful especially for storing data received through signaling.
  
-# 1.2.0 (RELEASED)
+# 1.2.0 ([RELEASED](/Webstrates/Webstrates/releases/tag/v1.2.0))
 - **Signaling**  
   Subscribe to signals on DOM elements (`DOMElement.webstrates.on('signal', fn)`) and receive messages from other clients sending signals on the DOM element (`DOMElement.webstrate.signal(msg[, recipient])`). Useful especially for huge amounts of data that will be expensive to continuously publish through the DOM (e.g. sensor data).
 
-# 1.3.0 (RELEASED)
+# 1.3.0 ([RELEASED](/Webstrates/Webstrates/releases/tag/v1.3.0))
 - **Semantic Versioning**  
   Both manual and automatic versioning. Users can manually label versions by calling `webstrate.tag(name)`. Additionally, operations will automatically and continuously be analyzed to create versions before and after activity bursts.
 
