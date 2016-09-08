@@ -15,7 +15,7 @@
 - **Signaling**  
   Subscribe to signals on DOM elements (`DOMElement.webstrates.on('signal', fn)`) and receive messages from other clients sending signals on the DOM element (`DOMElement.webstrate.signal(msg[, recipient])`). Useful especially for huge amounts of data that will be expensive to continuously publish through the DOM (e.g. sensor data).
 
-# 1.3.0
+# 1.3.0 (RELEASED)
 - **Semantic Versioning**  
   Both manual and automatic versioning. Users can manually label versions by calling `webstrate.tag(name)`. Additionally, operations will automatically and continuously be analyzed to create versions before and after activity bursts.
 
