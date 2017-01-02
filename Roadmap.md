@@ -19,7 +19,7 @@
 - **Semantic Versioning**  
   Both manual and automatic versioning. Users can manually label versions by calling `webstrate.tag(name)`. Additionally, operations will automatically and continuously be analyzed to create versions before and after activity bursts.
 
-# 1.4.0
+# 1.4.0 ([RELEASED](/Webstrates/Webstrates/releases/tag/v1.4.0))
 - **File management API**  
   Users can upload assets (scripts, audio, video, etc.) that will stored on the server.
 
