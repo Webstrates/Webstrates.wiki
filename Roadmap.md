@@ -24,6 +24,10 @@
   Users can upload assets (scripts, audio, video, etc.) that will stored on the server.
 
 # 1.5.0
+- **Signaling streaming using WebRTC**  
+  Peer-to-peer data streaming between users using WebRTC-based signaling.
+
+# 1.6.0
 - **Dashboard**  
   A dashboard that allows users to better manage their webstrates and see activities. The dashboard will provide an interface where users can see connected (and previously connected) clients, as well as delete and revert documents. The dashboard will also include a "time machine" where users can visually navigate the version history and monitor activity. Lastly, the dashboard will provide an interface for managing uploaded files.
 
