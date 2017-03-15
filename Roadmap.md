@@ -23,7 +23,7 @@
 - **File management API**  
   Users can upload assets (scripts, audio, video, etc.) that will stored on the server.
 
-# 1.5.0
+# 1.5.0 ([RELEASED](/Webstrates/Webstrates/releases/tag/v1.5.0))
 - **Signaling streaming using WebRTC**  
   Peer-to-peer data streaming between users using WebRTC-based signaling.
 
