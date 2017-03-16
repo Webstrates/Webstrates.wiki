@@ -124,33 +124,6 @@ $> sudo service nginx restart
 
 ## Enable SSL using Nginx
 
-The `client.js` needs a small change in order to get Webstrates@1.0.0 working with SSL. Open client.js
-as follows.
-
-```
-$> cd /opt/Webstrates/
-$> sudo nano static/client.js
-```
-
-Then change the following line
-
-```
-var websocket = new ReconnectingWebSocket(`ws://${location.host}/ws/`);
-```
-
-to
-
-```
-var websocket = new ReconnectingWebSocket(`wss://${location.host}/ws/`);
-```
-
-save the file and rebuild the project.
-
-```
-$> npm run build-babel
-$> chown -R webstrates:webstrates .
-```
-
 ### SSL Certificate
 
 Create self-signed certificate or request a valid certificate from letsencrypt service. For the latter
