@@ -101,11 +101,15 @@ server {
     server_name webstrates.example.com;
 
     location / {
-        proxy_pass http://127.0.0.1:7007;
+        proxy_buffer_size 128k;
+        proxy_buffers 8 256k;
+        proxy_busy_buffers_size 256k;
+
+        proxy_pass http://127.0.0.1:7007/;
         proxy_http_version 1.1;
         proxy_set_header Upgrade $http_upgrade;
         proxy_set_header Connection 'upgrade';
-        proxy_set_header X-Forwarded-For $remote_addr;
+        client_max_body_size 102M;
     }
 }
 ```
