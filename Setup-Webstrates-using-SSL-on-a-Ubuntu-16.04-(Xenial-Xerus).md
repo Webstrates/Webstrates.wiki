@@ -179,6 +179,10 @@ server {
     ssl_certificate_key /etc/letsencrypt/live/webstrates.example.com/privkey.pem;
 
     location / {
+        proxy_buffer_size 128k;
+        proxy_buffers 8 256k;
+        proxy_busy_buffers_size 256k;
+
         proxy_pass http://127.0.0.1:7007;
         proxy_http_version 1.1;
         proxy_set_header Upgrade $http_upgrade;
