@@ -7,9 +7,7 @@ from GitHub. Eventually, admin (sudo) privileges are required.
 $> cd /opt/
 $> sudo git clone https://github.com/Webstrates/Webstrates.git
 $> cd Webstrates/
-$> sudo cp config-sample.json config.json
-$> sudo npm install
-$> sudo npm run build-babel
+$> sudo npm build
 ```
 
 Test the Webstrates server by running `npm start`. It should produce the following output.
