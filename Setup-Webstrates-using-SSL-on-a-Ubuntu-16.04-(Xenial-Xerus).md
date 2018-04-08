@@ -7,8 +7,11 @@ from GitHub. Eventually, admin (sudo) privileges are required.
 $> cd /opt/
 $> sudo git clone https://github.com/Webstrates/Webstrates.git
 $> cd Webstrates/
-$> sudo npm build
+$> sudo npm install --production
+$> sudo npm run build
 ```
+
+More information on how to install node version >= 8 can be found at [https://nodejs.org/en/download/package-manager/](https://nodejs.org/en/download/package-manager/)
 
 Test the Webstrates server by running `npm start`. It should produce the following output.
 
