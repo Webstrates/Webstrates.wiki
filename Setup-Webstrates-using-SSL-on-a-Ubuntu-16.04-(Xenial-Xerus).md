@@ -101,6 +101,9 @@ server {
 
     server_name webstrates.example.com;
 
+    gzip on;
+    gzip_types text/plain text/html text/css application/json application/javascript text/xml application/xml text/javascript;
+
     location / {
         proxy_buffer_size 128k;
         proxy_buffers 8 256k;
@@ -179,6 +182,9 @@ server {
     ssl_certificate /etc/letsencrypt/live/webstrates.example.com/fullchain.pem;
     ssl_certificate_key /etc/letsencrypt/live/webstrates.example.com/privkey.pem;
 
+    gzip on;
+    gzip_types text/plain text/html text/css application/json application/javascript text/xml application/xml text/javascript;
+
     location / {
         proxy_buffer_size 128k;
         proxy_buffers 8 256k;
@@ -189,6 +195,7 @@ server {
         proxy_set_header Upgrade $http_upgrade;
         proxy_set_header Connection 'upgrade';
         proxy_set_header X-Forwarded-For $remote_addr;
+        client_max_body_size 102M;
     }
 }
 
