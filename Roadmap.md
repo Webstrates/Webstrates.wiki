@@ -27,19 +27,24 @@
 - **Signaling streaming using WebRTC**  
   Peer-to-peer data streaming between users using WebRTC-based signaling.
 
-# 1.6.0
+# 1.6.0 ([RELEASED](/Webstrates/Webstrates/releases/tag/v1.6.0))
+- **Completely rewritten in a modular fashion**
+  Access tokens, DOM Manipulation events and messaging.
+
+# 1.7.0
+- API for creation of webstrates (from files and URLs).
+- Activity history on the webstrate user object.
+- Full text search in the Webstrates database.
+
+# Way later...
 - **Dashboard**  
   A dashboard that allows users to better manage their webstrates and see activities. The dashboard will provide an interface where users can see connected (and previously connected) clients, as well as delete and revert documents. The dashboard will also include a "time machine" where users can visually navigate the version history and monitor activity. Lastly, the dashboard will provide an interface for managing uploaded files.
 
-# Way later...
 - **Identity management**  
   Lets users manage the webstrates they participate in and configure which webstrates will be allowed access to the client's credentials, etc. For instance, a user may decide to allow his GitHub (passport) account information to be visible to users of one document while remaining anonymous to the users of another document.
 
 - **Transclude tag**  
   A better way of transcluding elements without relying on an `<iframe>`. Will also allow for transclusion of subtrees and cross-domain transclusion. Will include both a seamless mode where just the contents of a webstrate's `<body>` tag is transcluded into another webstrate, as well as common transclusion functionality akin to how it works today.
-  
-- **Stream signaling**  
-  Lets users subscribe to signal streams (video, audio, etc.) through `DOMElement.webstrate.on('signalStream', fn)` and `DOMElement.webstrate.signalStream()`.
   
 - **Secure peer-to-peer signaling**  
   Users can establish secure connections among each other and transmit signals and signal streams without the data going through the Webstrates server.
