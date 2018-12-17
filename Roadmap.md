@@ -28,7 +28,7 @@
   Peer-to-peer data streaming between users using WebRTC-based signaling.
 
 # 1.6.0 ([RELEASED](/Webstrates/Webstrates/releases/tag/v1.6.0))
-- **Completely rewritten in a modular fashion**
+- **Completely rewritten in a modular fashion**  
   Access tokens, DOM Manipulation events and messaging.
 
 # 1.7.0
